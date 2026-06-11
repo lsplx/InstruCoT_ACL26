@@ -1,0 +1,9 @@
+{
+  "base_model": "Qwen/Qwen3.5-0.8B",
+  "train_file": "data/reproduction/instrucot_sft.jsonl",
+  "examples": 500,
+  "optimizer_steps": 100,
+  "device": "cuda:0",
+  "torch": "2.5.1+cu121",
+  "cuda_runtime": "12.1"
+}
